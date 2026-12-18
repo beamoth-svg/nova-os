@@ -1,1 +1,2 @@
 v32 bbfa719d17965f2355de8d81ff63e42c22bda49adcbc3d8fea244394905bc959 2026-12-18 Neu: Update-System
+v33 6c6d7dd23c7ea5d9c01728898b8f59f2e9a7fff71c5a401e2c3c8d80b7029d48 2026-12-18 Neu: NOVA Schutz, Anmeldung, Benutzer

@@ -1,9 +1,9 @@
 {
-  "version": "v32",
-  "file": "nova-update-v32.tar.gz",
-  "sha256": "bbfa719d17965f2355de8d81ff63e42c22bda49adcbc3d8fea244394905bc959",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v32.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v32.tar.gz.sig",
-  "notes": "Neu: Update-System",
-  "date": "2026-12-18T19:06:02Z"
+  "version": "v33",
+  "file": "nova-update-v33.tar.gz",
+  "sha256": "6c6d7dd23c7ea5d9c01728898b8f59f2e9a7fff71c5a401e2c3c8d80b7029d48",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v33.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v33.tar.gz.sig",
+  "notes": "Neu: NOVA Schutz, Anmeldung, Benutzer",
+  "date": "2026-12-18T19:39:39Z"
 }
