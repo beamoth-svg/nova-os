@@ -1,3 +1,4 @@
 v32 bbfa719d17965f2355de8d81ff63e42c22bda49adcbc3d8fea244394905bc959 2026-12-18 Neu: Update-System
 v33 6c6d7dd23c7ea5d9c01728898b8f59f2e9a7fff71c5a401e2c3c8d80b7029d48 2026-12-18 Neu: NOVA Schutz, Anmeldung, Benutzer
 v34 bc5803eed33c37c50acc300253980e52adae0010e9b0075e2bc5917f112e4f39 2026-12-18 Fix: Update startet NOVA sauber neu
+v35 140a476e6b8196a874162cc6954bd5c49ed9f794d8cf14ceb9e31161df9edea2 2026-12-18 Updates ersetzen NOVA vollständig

@@ -1,9 +1,9 @@
 {
-  "version": "v34",
-  "file": "nova-update-v34.tar.gz",
-  "sha256": "bc5803eed33c37c50acc300253980e52adae0010e9b0075e2bc5917f112e4f39",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v34.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v34.tar.gz.sig",
-  "notes": "Fix: Update startet NOVA sauber neu",
-  "date": "2026-12-18T19:49:05Z"
+  "version": "v35",
+  "file": "nova-update-v35.tar.gz",
+  "sha256": "140a476e6b8196a874162cc6954bd5c49ed9f794d8cf14ceb9e31161df9edea2",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v35.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v35.tar.gz.sig",
+  "notes": "Updates ersetzen NOVA vollständig",
+  "date": "2026-12-18T19:55:01Z"
 }
