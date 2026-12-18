@@ -1,0 +1,9 @@
+{
+  "version": "v32",
+  "file": "nova-update-v32.tar.gz",
+  "sha256": "bbfa719d17965f2355de8d81ff63e42c22bda49adcbc3d8fea244394905bc959",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v32.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v32.tar.gz.sig",
+  "notes": "Neu: Update-System",
+  "date": "2026-12-18T19:06:02Z"
+}
