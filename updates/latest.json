@@ -1,9 +1,9 @@
 {
-  "version": "v39",
-  "file": "nova-update-v39.tar.gz",
-  "sha256": "868f0be30116641593a32152cbec5cef91bcf3ddb02be1d3398059f66dca0fca",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v39.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v39.tar.gz.sig",
-  "notes": "v39: Bildschirm-Einstellungen, Treiber, Gaming-Modus",
-  "date": "2026-12-19T09:08:56Z"
+  "version": "v40",
+  "file": "nova-update-v40.tar.gz",
+  "sha256": "666ce97a612fb4c6d2ab2393a9d402e9f3281113966a44be2d863ce9e27c9308",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v40.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v40.tar.gz.sig",
+  "notes": "v40: Lumi, neues Design, Tastenkürzel, Sprachen",
+  "date": "2026-12-19T10:05:31Z"
 }
