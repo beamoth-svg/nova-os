@@ -1,9 +1,9 @@
 {
-  "version": "v37",
-  "file": "nova-update-v37.tar.gz",
-  "sha256": "edc0b93e6b64474fc2dc593bedf1d5efab1ddbb345f4d7741addd0274ccf3d0f",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v37.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v37.tar.gz.sig",
-  "notes": "v37: Nutzerdaten sichern, alte Systemdaten aufräumen",
-  "date": "2026-12-19T05:49:17Z"
+  "version": "v38",
+  "file": "nova-update-v38.tar.gz",
+  "sha256": "12728babd1c543af4f9c4939baeab1de9401de78c369f6ff2a9d01651af161d9",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v38.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v38.tar.gz.sig",
+  "notes": "v38: 5 neue Taskleisten-Designs, System-Apps im Task-Manager",
+  "date": "2026-12-19T08:22:39Z"
 }

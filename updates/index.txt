@@ -4,3 +4,4 @@ v34 bc5803eed33c37c50acc300253980e52adae0010e9b0075e2bc5917f112e4f39 2026-12-18 
 v35 140a476e6b8196a874162cc6954bd5c49ed9f794d8cf14ceb9e31161df9edea2 2026-12-18 Updates ersetzen NOVA vollständig
 v36 04cba9a64e7c59bd9d6ec45d8a2ee3aa8934f48a05c3152f45c592c4604be66b 2026-12-19 v36: Updates ersetzen NOVA vollständig
 v37 edc0b93e6b64474fc2dc593bedf1d5efab1ddbb345f4d7741addd0274ccf3d0f 2026-12-19 v37: Nutzerdaten sichern, alte Systemdaten aufräumen
+v38 12728babd1c543af4f9c4939baeab1de9401de78c369f6ff2a9d01651af161d9 2026-12-19 v38: 5 neue Taskleisten-Designs, System-Apps im Task-Manager
