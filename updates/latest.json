@@ -1,9 +1,9 @@
 {
-  "version": "v35",
-  "file": "nova-update-v35.tar.gz",
-  "sha256": "140a476e6b8196a874162cc6954bd5c49ed9f794d8cf14ceb9e31161df9edea2",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v35.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v35.tar.gz.sig",
-  "notes": "Updates ersetzen NOVA vollständig",
-  "date": "2026-12-18T19:55:01Z"
+  "version": "v36",
+  "file": "nova-update-v36.tar.gz",
+  "sha256": "04cba9a64e7c59bd9d6ec45d8a2ee3aa8934f48a05c3152f45c592c4604be66b",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v36.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v36.tar.gz.sig",
+  "notes": "v36: Updates ersetzen NOVA vollständig",
+  "date": "2026-12-19T05:37:07Z"
 }
