@@ -1,9 +1,9 @@
 {
-  "version": "v43",
-  "file": "nova-update-v43.tar.gz",
-  "sha256": "9687f5ec9606fd4ebc95960eef9618a60a8aee8ef1eafa6c15e2d2b7dcd16daf",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v43.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v43.tar.gz.sig",
-  "notes": "v43: Taskleisten- und Update-Fixes, Fehlerbericht",
-  "date": "2026-12-19T10:56:16Z"
+  "version": "v44",
+  "file": "nova-update-v44.tar.gz",
+  "sha256": "edf0a3d5749b8320147856264e1d0d36d9174268028417caad1d05a46c9682ad",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v44.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v44.tar.gz.sig",
+  "notes": "v44: NOVA Run, mehr Sicherheit, Verschlüsselung",
+  "date": "2026-12-19T17:02:59Z"
 }
