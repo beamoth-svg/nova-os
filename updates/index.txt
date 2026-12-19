@@ -7,3 +7,4 @@ v37 edc0b93e6b64474fc2dc593bedf1d5efab1ddbb345f4d7741addd0274ccf3d0f 2026-12-19 
 v38 12728babd1c543af4f9c4939baeab1de9401de78c369f6ff2a9d01651af161d9 2026-12-19 v38: 5 neue Taskleisten-Designs, System-Apps im Task-Manager
 v39 868f0be30116641593a32152cbec5cef91bcf3ddb02be1d3398059f66dca0fca 2026-12-19 v39: Bildschirm-Einstellungen, Treiber, Gaming-Modus
 v40 666ce97a612fb4c6d2ab2393a9d402e9f3281113966a44be2d863ce9e27c9308 2026-12-19 v40: Lumi, neues Design, Tastenkürzel, Sprachen
+v41 7261aafbee8572f7fe9f953b1fedc2083c7ff7fa2e154f8d7c0c559588cf6993 2026-12-19 v41: neue Lumi

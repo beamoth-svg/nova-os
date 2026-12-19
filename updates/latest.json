@@ -1,9 +1,9 @@
 {
-  "version": "v40",
-  "file": "nova-update-v40.tar.gz",
-  "sha256": "666ce97a612fb4c6d2ab2393a9d402e9f3281113966a44be2d863ce9e27c9308",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v40.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v40.tar.gz.sig",
-  "notes": "v40: Lumi, neues Design, Tastenkürzel, Sprachen",
-  "date": "2026-12-19T10:05:31Z"
+  "version": "v41",
+  "file": "nova-update-v41.tar.gz",
+  "sha256": "7261aafbee8572f7fe9f953b1fedc2083c7ff7fa2e154f8d7c0c559588cf6993",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v41.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v41.tar.gz.sig",
+  "notes": "v41: neue Lumi",
+  "date": "2026-12-19T10:11:53Z"
 }
