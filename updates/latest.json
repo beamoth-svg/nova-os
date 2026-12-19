@@ -1,9 +1,9 @@
 {
-  "version": "v41",
-  "file": "nova-update-v41.tar.gz",
-  "sha256": "7261aafbee8572f7fe9f953b1fedc2083c7ff7fa2e154f8d7c0c559588cf6993",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v41.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v41.tar.gz.sig",
-  "notes": "v41: neue Lumi",
-  "date": "2026-12-19T10:11:53Z"
+  "version": "v42",
+  "file": "nova-update-v42.tar.gz",
+  "sha256": "3940ba7404099b25250a2dc457e3767ee19c4dbe3c33c7a2695663a4b07cc22f",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v42.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v42.tar.gz.sig",
+  "notes": "v42: Sprechblase passt sich an",
+  "date": "2026-12-19T10:21:11Z"
 }
