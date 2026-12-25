@@ -1,9 +1,9 @@
 {
-  "version": "v47",
-  "file": "nova-update-v47.tar.gz",
-  "sha256": "1a42850264213c0d100d0b954288ed205972395b2e755d799b8dd1069e170215",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v47.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v47.tar.gz.sig",
-  "notes": "v47: mudo jedes Mal neu, Netz getrennt und Programme angehalten während der Bestätigung",
-  "date": "2026-12-25T17:13:36Z"
+  "version": "v48",
+  "file": "nova-update-v48.tar.gz",
+  "sha256": "b11f8b318ec99c360d4aae5721eacb96810e80d77906c9e8c21ba4cd7cdafdbe",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v48.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v48.tar.gz.sig",
+  "notes": "v48: mudo-Pflicht, gehärtetes mudo, Geschützter Ordner",
+  "date": "2026-12-25T19:13:41Z"
 }
