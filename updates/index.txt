@@ -15,3 +15,4 @@ v45 a3f7e1e97c31af683c5264ab255bfb464adf4414bf336ceabcd6289be91d09ec 2026-12-25 
 v46 b24ed20b4ad0aa1c16d791365000506d616e6a255a4d598e4ea0d4f7e253ee57 2026-12-25 v46: mudo – Administrator-Bestätigung nur direkt am PC
 v47 1a42850264213c0d100d0b954288ed205972395b2e755d799b8dd1069e170215 2026-12-25 v47: mudo jedes Mal neu, Netz getrennt und Programme angehalten während der Bestätigung
 v48 b11f8b318ec99c360d4aae5721eacb96810e80d77906c9e8c21ba4cd7cdafdbe 2026-12-25 v48: mudo-Pflicht, gehärtetes mudo, Geschützter Ordner
+v49 6031dbb08bd51ee12b2cedf75caa552dddfef871a9dcf1e6020b5070f8b101b0 2026-12-25 v49: unfälschbares mudo-Fenster, Infoschutz
