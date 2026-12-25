@@ -1,9 +1,9 @@
 {
-  "version": "v49",
-  "file": "nova-update-v49.tar.gz",
-  "sha256": "6031dbb08bd51ee12b2cedf75caa552dddfef871a9dcf1e6020b5070f8b101b0",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v49.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v49.tar.gz.sig",
-  "notes": "v49: unfälschbares mudo-Fenster, Infoschutz",
-  "date": "2026-12-25T19:58:07Z"
+  "version": "v50",
+  "file": "nova-update-v50.tar.gz",
+  "sha256": "7829c16393c2628854e39e2c5107583603603e4713bf52abcb6ed9d7a5bdeefb",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v50.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v50.tar.gz.sig",
+  "notes": "v50: alle nova-Befehle nur mit mudo",
+  "date": "2026-12-25T20:33:33Z"
 }
