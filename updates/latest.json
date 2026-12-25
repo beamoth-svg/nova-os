@@ -1,9 +1,9 @@
 {
-  "version": "v46",
-  "file": "nova-update-v46.tar.gz",
-  "sha256": "b24ed20b4ad0aa1c16d791365000506d616e6a255a4d598e4ea0d4f7e253ee57",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v46.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v46.tar.gz.sig",
-  "notes": "v46: mudo – Administrator-Bestätigung nur direkt am PC",
-  "date": "2026-12-25T14:52:16Z"
+  "version": "v47",
+  "file": "nova-update-v47.tar.gz",
+  "sha256": "1a42850264213c0d100d0b954288ed205972395b2e755d799b8dd1069e170215",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v47.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v47.tar.gz.sig",
+  "notes": "v47: mudo jedes Mal neu, Netz getrennt und Programme angehalten während der Bestätigung",
+  "date": "2026-12-25T17:13:36Z"
 }
