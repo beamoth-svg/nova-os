@@ -1,9 +1,9 @@
 {
-  "version": "v44",
-  "file": "nova-update-v44.tar.gz",
-  "sha256": "edf0a3d5749b8320147856264e1d0d36d9174268028417caad1d05a46c9682ad",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v44.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v44.tar.gz.sig",
-  "notes": "v44: NOVA Run, mehr Sicherheit, Verschlüsselung",
-  "date": "2026-12-19T17:02:59Z"
+  "version": "v45",
+  "file": "nova-update-v45.tar.gz",
+  "sha256": "a3f7e1e97c31af683c5264ab255bfb464adf4414bf336ceabcd6289be91d09ec",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v45.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v45.tar.gz.sig",
+  "notes": "v45: nse, nsepull, Firewall, Arbeitsflächen, 130 Befehle, Fix doppelte Sitzung",
+  "date": "2026-12-25T13:13:06Z"
 }
