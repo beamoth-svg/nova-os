@@ -1,9 +1,9 @@
 {
-  "version": "v45",
-  "file": "nova-update-v45.tar.gz",
-  "sha256": "a3f7e1e97c31af683c5264ab255bfb464adf4414bf336ceabcd6289be91d09ec",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v45.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v45.tar.gz.sig",
-  "notes": "v45: nse, nsepull, Firewall, Arbeitsflächen, 130 Befehle, Fix doppelte Sitzung",
-  "date": "2026-12-25T13:13:06Z"
+  "version": "v46",
+  "file": "nova-update-v46.tar.gz",
+  "sha256": "b24ed20b4ad0aa1c16d791365000506d616e6a255a4d598e4ea0d4f7e253ee57",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v46.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v46.tar.gz.sig",
+  "notes": "v46: mudo – Administrator-Bestätigung nur direkt am PC",
+  "date": "2026-12-25T14:52:16Z"
 }

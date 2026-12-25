@@ -12,3 +12,4 @@ v42 3940ba7404099b25250a2dc457e3767ee19c4dbe3c33c7a2695663a4b07cc22f 2026-12-19 
 v43 9687f5ec9606fd4ebc95960eef9618a60a8aee8ef1eafa6c15e2d2b7dcd16daf 2026-12-19 v43: Taskleisten- und Update-Fixes, Fehlerbericht
 v44 edf0a3d5749b8320147856264e1d0d36d9174268028417caad1d05a46c9682ad 2026-12-19 v44: NOVA Run, mehr Sicherheit, Verschlüsselung
 v45 a3f7e1e97c31af683c5264ab255bfb464adf4414bf336ceabcd6289be91d09ec 2026-12-25 v45: nse, nsepull, Firewall, Arbeitsflächen, 130 Befehle, Fix doppelte Sitzung
+v46 b24ed20b4ad0aa1c16d791365000506d616e6a255a4d598e4ea0d4f7e253ee57 2026-12-25 v46: mudo – Administrator-Bestätigung nur direkt am PC
