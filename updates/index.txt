@@ -18,3 +18,4 @@ v48 b11f8b318ec99c360d4aae5721eacb96810e80d77906c9e8c21ba4cd7cdafdbe 2026-12-25 
 v49 6031dbb08bd51ee12b2cedf75caa552dddfef871a9dcf1e6020b5070f8b101b0 2026-12-25 v49: unfälschbares mudo-Fenster, Infoschutz
 v50 7829c16393c2628854e39e2c5107583603603e4713bf52abcb6ed9d7a5bdeefb 2026-12-25 v50: alle nova-Befehle nur mit mudo
 v51 b0ff26ae343a3aa4c0c7e8ac88a94f0f305cc75f74d7ba987ef719236cf9d8c3 2026-12-25 v51: NOVA Übersetzer
+v52 72e754ac506baf2f8604210d3a88afbcda374f6b1b2b73d268a0c8ca5bb0657e 2026-12-25 v52: sparsam, Fenster ziehen ohne Ruckeln, Start-Animation

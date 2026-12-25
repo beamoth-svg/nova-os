@@ -1,9 +1,9 @@
 {
-  "version": "v51",
-  "file": "nova-update-v51.tar.gz",
-  "sha256": "b0ff26ae343a3aa4c0c7e8ac88a94f0f305cc75f74d7ba987ef719236cf9d8c3",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v51.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v51.tar.gz.sig",
-  "notes": "v51: NOVA Übersetzer",
-  "date": "2026-12-25T20:50:59Z"
+  "version": "v52",
+  "file": "nova-update-v52.tar.gz",
+  "sha256": "72e754ac506baf2f8604210d3a88afbcda374f6b1b2b73d268a0c8ca5bb0657e",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v52.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v52.tar.gz.sig",
+  "notes": "v52: sparsam, Fenster ziehen ohne Ruckeln, Start-Animation",
+  "date": "2026-12-25T21:29:39Z"
 }
