@@ -1,9 +1,9 @@
 {
-  "version": "v53",
-  "file": "nova-update-v53.tar.gz",
-  "sha256": "9f56b99eaadc9fd7897ca50ad4f22ef1384998cd3ae47aa55b3d0525c47f265f",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v53.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v53.tar.gz.sig",
-  "notes": "v53: Schutzstufen, Einstellungen fragen nur beim Öffnen, mehr Animationen",
-  "date": "2026-12-26T08:50:51Z"
+  "version": "v54",
+  "file": "nova-update-v54.tar.gz",
+  "sha256": "405e3b1282185b618832cb3b85b932fbe8385605d3ddd6a1125bbcef5379b82a",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v54.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v54.tar.gz.sig",
+  "notes": "v54: Taskleiste klebte nach dem Update oben",
+  "date": "2026-12-26T19:09:44Z"
 }
