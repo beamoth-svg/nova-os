@@ -1,9 +1,9 @@
 {
-  "version": "v52",
-  "file": "nova-update-v52.tar.gz",
-  "sha256": "72e754ac506baf2f8604210d3a88afbcda374f6b1b2b73d268a0c8ca5bb0657e",
-  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v52.tar.gz",
-  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v52.tar.gz.sig",
-  "notes": "v52: sparsam, Fenster ziehen ohne Ruckeln, Start-Animation",
-  "date": "2026-12-25T21:29:39Z"
+  "version": "v53",
+  "file": "nova-update-v53.tar.gz",
+  "sha256": "9f56b99eaadc9fd7897ca50ad4f22ef1384998cd3ae47aa55b3d0525c47f265f",
+  "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v53.tar.gz",
+  "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v53.tar.gz.sig",
+  "notes": "v53: Schutzstufen, Einstellungen fragen nur beim Öffnen, mehr Animationen",
+  "date": "2026-12-26T08:50:51Z"
 }
