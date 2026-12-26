@@ -20,4 +20,4 @@ v50 7829c16393c2628854e39e2c5107583603603e4713bf52abcb6ed9d7a5bdeefb 2026-12-25 
 v51 b0ff26ae343a3aa4c0c7e8ac88a94f0f305cc75f74d7ba987ef719236cf9d8c3 2026-12-25 v51: NOVA Übersetzer
 v52 72e754ac506baf2f8604210d3a88afbcda374f6b1b2b73d268a0c8ca5bb0657e 2026-12-25 v52: sparsam, Fenster ziehen ohne Ruckeln, Start-Animation
 v53 9f56b99eaadc9fd7897ca50ad4f22ef1384998cd3ae47aa55b3d0525c47f265f 2026-12-26 v53: Schutzstufen, Einstellungen fragen nur beim Öffnen, mehr Animationen
-v54 405e3b1282185b618832cb3b85b932fbe8385605d3ddd6a1125bbcef5379b82a 2026-12-26 v54: Taskleiste klebte nach dem Update oben
+v54 4c51cfe10fcc7a43c3491433236369387575b4b09d9f0f33b8867e5cf10a0a65 2026-12-26 v54: Taskleiste klebte nach dem Update oben

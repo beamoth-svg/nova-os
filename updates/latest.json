@@ -1,9 +1,9 @@
 {
   "version": "v54",
   "file": "nova-update-v54.tar.gz",
-  "sha256": "405e3b1282185b618832cb3b85b932fbe8385605d3ddd6a1125bbcef5379b82a",
+  "sha256": "4c51cfe10fcc7a43c3491433236369387575b4b09d9f0f33b8867e5cf10a0a65",
   "url": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v54.tar.gz",
   "signature": "https://raw.githubusercontent.com/beamoth-svg/nova-os/main/updates/nova-update-v54.tar.gz.sig",
   "notes": "v54: Taskleiste klebte nach dem Update oben",
-  "date": "2026-12-26T19:09:44Z"
+  "date": "2026-12-26T19:29:46Z"
 }
